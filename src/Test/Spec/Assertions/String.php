@@ -1,13 +1,14 @@
 <?php
+declare(strict_types=1);
 
-$_startsWith = function ($subs, $str) {
-    return str_starts_with($str, $subs);
-};
+namespace Test\Spec\Assertions\String;
 
-$_endsWith = function ($subs, $str) {
-    return str_ends_with($str, $subs);
-};
+function _startsWith(string $subs, string $str): bool
+{
+    return \str_starts_with($str, $subs);
+}
 
-$exports['_startsWith'] = $_startsWith;
-$exports['_endsWith'] = $_endsWith;
-return $exports;
+function _endsWith(string $subs, string $str): bool
+{
+    return \str_ends_with($str, $subs);
+}

@@ -1,9 +1,9 @@
 <?php
+declare(strict_types=1);
 
-$exports['write'] = function ($s) {
-    return function () use ($s) {
-        echo $s;
-    };
-};
+namespace Test\Spec\Console;
 
-return $exports;
+function write(string $s): void
+{
+    echo $s;
+}

@@ -1,9 +1,10 @@
 <?php
+declare(strict_types=1);
 
-$exports['exit'] = function ($code) {
-    return function () use ($code) {
-        exit($code);
-    };
-};
+namespace Test\Spec\Runner;
 
-return $exports;
+#[\PhpursExport('exit')]
+function exitProcess(int $code): void
+{
+    exit($code);
+}
